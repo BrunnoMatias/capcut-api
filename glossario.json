@@ -1,0 +1,22 @@
+{
+ "nomes": [
+  "newhack",
+  "Brunno Matias",
+  "Rodrigo Terron",
+  "Estúdio VIZTA",
+  "CapCut",
+  "Claude",
+  "Locaweb"
+ ],
+ "trocas": {
+  "new hack": "newhack",
+  "newhack": "newhack",
+  "new-hack": "newhack",
+  "loca web": "Locaweb",
+  "locaweb": "Locaweb",
+  "co founder": "Cofounder",
+  "co-founder": "Cofounder",
+  "cofounder": "Cofounder",
+  "object storage": "Object Storage"
+ }
+}

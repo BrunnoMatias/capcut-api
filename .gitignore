@@ -1,0 +1,17 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Rascunhos de cliente e testes ficam fora do GitHub
+backups/
+teste/
+testes/
+
+# macOS
+.DS_Store
+
+# Segredos
+.env
+*.key
+*.pem

@@ -3,10 +3,12 @@
 __pycache__/
 *.pyc
 
-# Rascunhos de cliente e testes ficam fora do GitHub
+# Rascunhos de cliente ficam fora do GitHub
 backups/
 teste/
-testes/
+
+# Glossário pessoal (nomes de clientes); o glossario.json do repo é só exemplo
+glossario.local.json
 
 # macOS
 .DS_Store

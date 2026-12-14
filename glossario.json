@@ -1,22 +1,16 @@
 {
  "nomes": [
-  "newhack",
-  "Brunno Matias",
-  "Rodrigo Terron",
-  "Estúdio VIZTA",
   "CapCut",
-  "Claude",
-  "Locaweb"
+  "DaVinci Resolve",
+  "OpenAI",
+  "Codex",
+  "Acme Studio"
  ],
  "trocas": {
-  "new hack": "newhack",
-  "newhack": "newhack",
-  "new-hack": "newhack",
-  "loca web": "Locaweb",
-  "locaweb": "Locaweb",
-  "co founder": "Cofounder",
-  "co-founder": "Cofounder",
-  "cofounder": "Cofounder",
-  "object storage": "Object Storage"
+  "cap cut": "CapCut",
+  "capcut": "CapCut",
+  "open ai": "OpenAI",
+  "davinci": "DaVinci",
+  "acme studio": "Acme Studio"
  }
 }

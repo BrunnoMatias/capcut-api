@@ -12,7 +12,8 @@ import numpy as np
 AQUI = Path(__file__).resolve().parent
 MODELO = "mlx-community/whisper-large-v3-turbo"
 TAXA = 16000
-GLOSSARIO = json.loads((AQUI / "glossario.json").read_text())
+# glossario.local.json (fora do Git) tem prioridade sobre o exemplo do repo
+GLOSSARIO = json.loads(next(p for p in (AQUI / "glossario.local.json", AQUI / "glossario.json") if p.exists()).read_text())
 
 
 def carregar(arquivo):
